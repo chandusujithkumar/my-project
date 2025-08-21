@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+}
+.sidebar{
+    flex: 1;
+    background: whitesmoke;
+}
+.main{
+    flex: 3;
+    background: whitesmoke;
+}
+@media (max-width: 600px){
+    .container{
+        flex-direction: column;
+    }
+    .sidebar{
+        background-color: red;
+    }
+}

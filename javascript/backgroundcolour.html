@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background color</title>
+</head>
+<body>
+    <h1>Background color change on click</h1>
+    <button id="colorBtn" onclick="changeBackgroundColor()">Change Background Color</button>
+    <script>
+        function changeBackgroundColor(){
+            let colors = ["red", "orange", "green", "blue"]; 
+            let randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+</body>
+</html>

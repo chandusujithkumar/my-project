@@ -1,0 +1,27 @@
+#itemlist{
+    list-style-type:none;
+    padding: 0;
+    margin-top: 20px;
+}
+li{
+    display: inline;
+    padding: 10px;
+    margin:5px;
+    border-bottom: 1px solid#ccc;
+    background-color: aliceblue;
+    align-items:center;
+    cursor: pointer;
+
+}
+li:hover{
+    background-color: red;
+    border:1px solid#ccc;
+    color:whitesmoke;
+}
+#container{
+    margin: 10px;
+    padding:20px;
+    border:2px solid black;
+    background-color: lightyellow;
+    
+}
